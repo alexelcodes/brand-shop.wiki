@@ -1,0 +1,8 @@
+* [Index](https://github.com/kot-alex/brand-shop/wiki/Index)
+* [Catalog](https://github.com/kot-alex/brand-shop/wiki/Catalog)
+* [Product](https://github.com/kot-alex/brand-shop/wiki/Product)
+* [Cart](https://github.com/kot-alex/brand-shop/wiki/Cart)
+* [Log in](https://github.com/kot-alex/brand-shop/wiki/Log-in)
+* [Registration](https://github.com/kot-alex/brand-shop/wiki/Registration)
+* [Account](https://github.com/kot-alex/brand-shop/wiki/Account)
+* [Admin panel](https://github.com/kot-alex/brand-shop/wiki/Admin-panel)
