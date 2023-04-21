@@ -1,0 +1,1 @@
+<img src='https://github.com/kot-alex/brand-shop/blob/main/documentation/erd.png'/>
