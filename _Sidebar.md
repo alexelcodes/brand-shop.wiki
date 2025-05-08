@@ -12,4 +12,4 @@
   * #### [Log in](Log-in)
   * #### [Registration](Registration)
   * #### [Account](Account)
-  * #### [Admin Panel](Admin)
+  * #### [Admin Panel](Admin-panel)
