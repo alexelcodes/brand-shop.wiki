@@ -5,7 +5,7 @@
 * ### [ER diagram](ER-diagram)
 * ### [Sitemap](Sitemap)
 * ### [Layouts](Layouts)
-  * #### [Index](Layouts-Index)
+  * #### [Index](Index)
   * #### [Catalog](Layouts-Catalog)
   * #### [Product](Layouts-Product)
   * #### [Cart](Layouts-Cart)
