@@ -1,4 +1,4 @@
-> ## 📚 Documentation
+> ### 📚 Documentation
 
 - [Home](Home)
 - [Architecture](Architecture)
