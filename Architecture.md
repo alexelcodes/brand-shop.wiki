@@ -1,1 +1,1 @@
-<img src='https://github.com/kot-alex/brand-shop/blob/main/documentation/architecture.png'/>
+<img src="https://raw.githubusercontent.com/alexelkinx/brand-shop/main/documentation/architecture.png" />
