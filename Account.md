@@ -16,10 +16,10 @@
 <table class="iksweb">
     <tbody>
         <tr>
-            <td><img src="https://raw.githubusercontent.com/alexelkinx/brand-shop/main/documentation/layouts/account-orders-mobile.png" /></td>
-            <td><img src="https://raw.githubusercontent.com/alexelkinx/brand-shop/main/documentation/layouts/account-order-details-mobile.png" /></td>
-            <td><img src="https://raw.githubusercontent.com/alexelkinx/brand-shop/main/documentation/layouts/account-info-mobile.png" /></td>
-            <td><img src="https://raw.githubusercontent.com/alexelkinx/brand-shop/main/documentation/layouts/account-edit-info-mobile.png" /></td>
+            <td><img src="https://raw.githubusercontent.com/alexelkinx/brand-shop/main/design/layouts/account-orders-mobile.png" /></td>
+            <td><img src="https://raw.githubusercontent.com/alexelkinx/brand-shop/main/design/layouts/account-order-details-mobile.png" /></td>
+            <td><img src="https://raw.githubusercontent.com/alexelkinx/brand-shop/main/design/layouts/account-info-mobile.png" /></td>
+            <td><img src="https://raw.githubusercontent.com/alexelkinx/brand-shop/main/design/layouts/account-edit-info-mobile.png" /></td>
         </tr>
     </tbody>
 </table>
