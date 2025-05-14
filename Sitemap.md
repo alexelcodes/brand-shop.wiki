@@ -1,1 +1,1 @@
-<img src="https://raw.githubusercontent.com/alexelkinx/brand-shop/main/design/sitemap.png" />
+<img src="https://raw.githubusercontent.com/alexeldev/brand-shop/main/design/sitemap.png" />
